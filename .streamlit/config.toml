@@ -1,0 +1,28 @@
+[theme]
+
+base = "dark"
+
+primaryColor = "#00ff41"
+
+backgroundColor = "#0a0a0a"
+
+secondaryBackgroundColor = "#0d1f0d"
+
+textColor = "#00ff41"
+
+font = "monospace"
+
+codeFont = "monospace"
+
+headingFont = "monospace"
+
+
+[theme.sidebar]
+
+primaryColor = "#00ff41"
+
+backgroundColor = "#050505"
+
+secondaryBackgroundColor = "#0d1f0d"
+
+textColor = "#00cc33"
