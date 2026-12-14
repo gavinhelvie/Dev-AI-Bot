@@ -23,7 +23,7 @@ Created by Gavin, an IT student at SNHU, as a project for his scripting class.
 ## Installation
 
 1. Clone the repo:
-   git clone [your repo URL]
+   git clone https://github.com/gavinhelvie/Dev-AI-Bot
    cd [folder name]
 2. Install dependencies:
    pip install -r requirements.txt
