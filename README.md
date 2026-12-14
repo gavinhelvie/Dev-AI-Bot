@@ -20,13 +20,20 @@ Created by Gavin, an IT student at SNHU, as a project for his scripting class.
 - A free Groq API key (https://console.groq.com)
 - Windows (the File Creator's "Open folder" button uses `os.startfile`)
 
+## Installation
+
+1. Clone the repo:
+   git clone [your repo URL]
+   cd [folder name]
+2. Install dependencies:
+   pip install -r requirements.txt
+3. Create `.streamlit/secrets.toml` and add your key:
+   GROQ_API_KEY = "your-key-here"
+4. Put `config.toml` in the `.streamlit/` folder too (it holds the theme).
+
 ## Usage
 
-Create a folder called .streamlit in your python folder with the files config.toml and secrets.toml
-
-Run  pip install -r requirements.txt in  your terminal to install all the required libraries
-
-Run  python -m streamlit run devaibot.py  to run the file
+python -m streamlit run devaibot.py
 
 Enter your name (capitalized, letters only, e.g. "Gavin"), then pick a mode in the sidebar.
 
@@ -38,9 +45,8 @@ Enter your name (capitalized, letters only, e.g. "Gavin"), then pick a mode in t
 | file_creator.py | AI-powered file generation |
 | language_database.py | shelve database + Language DB UI |
 | news_ticker.py | Scrapes Hacker News and shows the ticker |
-| config.toml | Custom streamlit theme |
-| secrets.toml | Allow access to API Key |
+| config.toml | Streamlit theme |
 
 ## Notes
 
-- This project is for educational purposes only.
+- This is for education purposes only.
