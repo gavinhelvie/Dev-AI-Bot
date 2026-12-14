@@ -33,6 +33,10 @@ Created by Gavin, an IT student at SNHU, as a project for his scripting class.
 
 ## Usage
 
+pip install -r requirements.txt
+
+add your key to .streamlit/secrets.toml
+
 python -m streamlit run devaibot.py
 
 Enter your name (capitalized, letters only, e.g. "Gavin"), then pick a mode in the sidebar.
